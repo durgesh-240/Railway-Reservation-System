@@ -1,0 +1,104 @@
+==================================================
+        RAILWAY RESERVATION SYSTEM
+              CLASS DIAGRAM
+==================================================
+
+                    RailwaySystem
+                           |
+        ------------------------------------------------
+        |               |              |               |
+      Train      ReservationList   WaitingQueue   CancellationStack
+                           |
+                     PassengerNode
+                           |
+                      Passenger
+
+
+Passenger
+----------
+- passengerID : int
+- name : string
+- age : int
+- gender : char
+- seatNumber : int
+- status : string
+- fare : double
+
++ getters()
++ setters()
++ displayPassenger()
++ generateTicket()
+
+
+PassengerNode
+-------------
+- data : Passenger
+- next : PassengerNode*
+
+
+ReservationList
+---------------
+- head : PassengerNode*
+- tail : PassengerNode*
+
++ insertPassenger()
++ removePassenger()
++ searchPassenger()
++ displayPassengers()
++ countPassengers()
+
+
+WaitingQueue
+------------
+- front : PassengerNode*
+- rear : PassengerNode*
+
++ enqueue()
++ dequeue()
++ peek()
++ size()
++ displayWaitingList()
+
+
+CancellationStack
+-----------------
+- top : PassengerNode*
+
++ push()
++ pop()
++ peek()
++ size()
++ displayHistory()
+
+
+Train
+-----
+- trainNumber
+- trainName
+- source
+- destination
+- totalSeats
+- fare
+- seats
+
++ allocateSeat()
++ freeSeat()
++ allocateSpecificSeat()
++ getAvailableSeats()
++ isFull()
++ displayTrainInfo()
+
+
+RailwaySystem
+-------------
+- train
+- reservations
+- waitingList
+- cancellationHistory
+- nextPassengerID
+
++ bookTicket()
++ cancelTicket()
++ searchPassenger()
++ undoCancellation()
++ displayStatistics()

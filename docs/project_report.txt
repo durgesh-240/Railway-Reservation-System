@@ -1,0 +1,120 @@
+==================================================
+            PROJECT REPORT
+==================================================
+
+Project Title:
+Railway Reservation System using
+Object-Oriented Programming and
+Data Structures in C++
+
+--------------------------------------------------
+
+1. OBJECTIVE
+
+The objective of this project is to develop
+a Railway Reservation System that demonstrates
+the practical implementation of Object-Oriented
+Programming concepts and Data Structures using C++.
+
+The project simulates real-world railway
+reservation operations including ticket booking,
+cancellation, waiting list management,
+and undo cancellation functionality.
+
+--------------------------------------------------
+
+2. FEATURES
+
+• Ticket Booking
+• Ticket Cancellation
+• Waiting List Management
+• Cancellation History
+• Undo Cancellation
+• Passenger Search
+• Train Information
+• Statistics Dashboard
+• Exception Handling
+
+--------------------------------------------------
+
+3. OOP CONCEPTS USED
+
+• Classes and Objects
+• Encapsulation
+• Constructors
+• Destructors
+• Composition
+• Exception Handling
+• Dynamic Memory Allocation
+
+--------------------------------------------------
+
+4. DATA STRUCTURES USED
+
+Linked List:
+Used to store confirmed reservations.
+
+Queue:
+Used to manage waiting list passengers.
+
+Stack:
+Used to maintain cancellation history
+and implement undo functionality.
+
+Vector:
+Used to manage train seat occupancy.
+
+--------------------------------------------------
+
+5. TIME COMPLEXITIES
+
+Insert Passenger          O(1)
+Delete Passenger          O(n)
+Search Passenger          O(n)
+
+Enqueue                   O(1)
+Dequeue                   O(1)
+
+Push                      O(1)
+Pop                       O(1)
+
+Seat Allocation           O(n)
+
+--------------------------------------------------
+
+6. FILE STRUCTURE
+
+main.cpp
+
+Include/
+    passenger.h
+    passengerNode.h
+    reservationList.h
+    waitingQueue.h
+    cancellationStack.h
+    train.h
+    railwaySystem.h
+    exception.h
+
+src/
+    passenger.cpp
+    reservationList.cpp
+    waitingQueue.cpp
+    cancellationStack.cpp
+    train.cpp
+    railwaySystem.cpp
+
+--------------------------------------------------
+
+7. CONCLUSION
+
+The project successfully demonstrates
+the implementation of Object-Oriented
+Programming and Data Structures
+through a real-world application.
+
+The system provides functionality for
+ticket booking, cancellation, waiting
+list management, and undo operations
+while maintaining modularity,
+maintainability, and efficiency.

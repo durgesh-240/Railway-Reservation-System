@@ -1,0 +1,98 @@
+==================================================
+        RAILWAY RESERVATION SYSTEM
+               FLOWCHART
+==================================================
+
+                START
+                  |
+                  V
+           Display Menu
+                  |
+                  V
+          User selects option
+                  |
+        ------------------------
+        |          |           |
+        V          V           V
+      Book      Cancel      Search
+      Ticket    Ticket     Passenger
+
+
+BOOK TICKET
+-----------
+
+Enter passenger details
+          |
+          V
+Train Full?
+      |
+  +---+---+
+  |       |
+ NO      YES
+  |       |
+Allocate  Add to
+Seat      Waiting Queue
+  |
+  V
+Insert into
+Reservation List
+  |
+  V
+Generate Ticket
+
+
+CANCEL TICKET
+-------------
+
+Search Passenger
+        |
+        V
+Passenger Found?
+        |
+    +---+---+
+    |       |
+   NO      YES
+    |       |
+ Error    Remove from
+          Reservation
+                |
+                V
+           Free Seat
+                |
+                V
+      Push to Cancellation
+              Stack
+                |
+                V
+      Waiting List Empty?
+                |
+          +-----+-----+
+          |           |
+         YES         NO
+          |           |
+         End      Promote
+                    Passenger
+
+
+UNDO CANCELLATION
+-----------------
+
+Stack Empty?
+      |
+  +---+---+
+  |       |
+ YES      NO
+  |       |
+ End     Pop Passenger
+              |
+              V
+      Original Seat Free?
+              |
+          +---+---+
+          |       |
+         YES     NO
+          |       |
+   Confirm Ticket
+          |
+          V
+     Add to Waiting

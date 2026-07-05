@@ -1,0 +1,16 @@
+# Compiled executables
+main
+*.exe
+*.out
+
+# macOS files
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Build folders
+build/
+
+# Object files
+*.o
