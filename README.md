@@ -247,4 +247,4 @@ This project helped in understanding:
 
 **Durgesh Kushwaha**
 
-B.Tech Computer Science Engineering Student
+B.E. Computer Science Engineering Student
